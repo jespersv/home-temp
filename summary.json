@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-17T07:00:10.7793464Z",
+  "generatedUtc": "2026-12-18T07:00:17.0065774Z",
   "rooms": [
     "Attic",
     "Bedroom 2",
@@ -108274,45 +108274,45 @@
       "date": "2026-12-17",
       "room": "Attic",
       "temperature": {
-        "min": 7.41,
-        "avg": 7.59,
+        "min": 5.31,
+        "avg": 6.91,
         "max": 7.86,
-        "count": 7
+        "count": 23
       },
       "humidity": {
-        "min": 84.29,
-        "avg": 85.02,
+        "min": 83.51,
+        "avg": 84.33,
         "max": 85.67,
-        "count": 7
+        "count": 23
       },
       "pressure": {
         "min": 999,
-        "avg": 1000.4,
-        "max": 1002,
-        "count": 7
+        "avg": 1001.9,
+        "max": 1006,
+        "count": 23
       },
-      "battery": 88
+      "battery": 85
     },
     {
       "date": "2026-12-17",
       "room": "Bedroom 2",
       "temperature": {
-        "min": 20.22,
-        "avg": 20.24,
+        "min": 20.16,
+        "avg": 20.21,
         "max": 20.27,
-        "count": 7
+        "count": 23
       },
       "humidity": {
-        "min": 41.55,
-        "avg": 42.01,
+        "min": 39.11,
+        "avg": 41.01,
         "max": 42.85,
-        "count": 7
+        "count": 23
       },
       "pressure": {
         "min": 1014,
-        "avg": 1015,
-        "max": 1017,
-        "count": 7
+        "avg": 1016.6,
+        "max": 1021,
+        "count": 23
       },
       "battery": 100
     },
@@ -108321,21 +108321,21 @@
       "room": "Hallway 2nd Floor",
       "temperature": {
         "min": 22.12,
-        "avg": 22.23,
-        "max": 22.39,
-        "count": 7
+        "avg": 22.28,
+        "max": 22.58,
+        "count": 23
       },
       "humidity": {
-        "min": 43.11,
-        "avg": 43.82,
+        "min": 40.2,
+        "avg": 42.83,
         "max": 45.17,
-        "count": 7
+        "count": 23
       },
       "pressure": {
         "min": 1029,
-        "avg": 1030.3,
-        "max": 1032,
-        "count": 7
+        "avg": 1031.7,
+        "max": 1036,
+        "count": 23
       },
       "battery": 100
     },
@@ -108343,22 +108343,22 @@
       "date": "2026-12-17",
       "room": "Kitchen",
       "temperature": {
-        "min": 23.26,
-        "avg": 23.35,
-        "max": 23.47,
-        "count": 7
+        "min": 23.09,
+        "avg": 23.36,
+        "max": 23.85,
+        "count": 23
       },
       "humidity": {
-        "min": 39.22,
-        "avg": 39.93,
-        "max": 41,
-        "count": 7
+        "min": 36.22,
+        "avg": 39.01,
+        "max": 42.24,
+        "count": 23
       },
       "pressure": {
         "min": 1018,
-        "avg": 1019,
-        "max": 1021,
-        "count": 7
+        "avg": 1020.5,
+        "max": 1025,
+        "count": 23
       },
       "battery": 100
     },
@@ -108366,21 +108366,136 @@
       "date": "2026-12-17",
       "room": "Office 1",
       "temperature": {
-        "min": 22.69,
-        "avg": 22.98,
-        "max": 23.34,
-        "count": 7
+        "min": 22.57,
+        "avg": 23.18,
+        "max": 23.64,
+        "count": 23
       },
       "humidity": {
-        "min": 41.23,
-        "avg": 41.79,
-        "max": 42.69,
-        "count": 7
+        "min": 37.96,
+        "avg": 40.78,
+        "max": 42.99,
+        "count": 23
       },
       "pressure": {
         "min": 1000,
-        "avg": 1001,
-        "max": 1003,
+        "avg": 1002.5,
+        "max": 1007,
+        "count": 23
+      },
+      "battery": 100
+    },
+    {
+      "date": "2026-12-18",
+      "room": "Attic",
+      "temperature": {
+        "min": 2.41,
+        "avg": 3.07,
+        "max": 4.29,
+        "count": 7
+      },
+      "humidity": {
+        "min": 82.78,
+        "avg": 83.41,
+        "max": 84.66,
+        "count": 7
+      },
+      "pressure": {
+        "min": 1005,
+        "avg": 1006,
+        "max": 1007,
+        "count": 7
+      },
+      "battery": 85
+    },
+    {
+      "date": "2026-12-18",
+      "room": "Bedroom 2",
+      "temperature": {
+        "min": 19.98,
+        "avg": 20.04,
+        "max": 20.13,
+        "count": 7
+      },
+      "humidity": {
+        "min": 36.25,
+        "avg": 36.82,
+        "max": 37.79,
+        "count": 7
+      },
+      "pressure": {
+        "min": 1020,
+        "avg": 1020.7,
+        "max": 1021,
+        "count": 7
+      },
+      "battery": 100
+    },
+    {
+      "date": "2026-12-18",
+      "room": "Hallway 2nd Floor",
+      "temperature": {
+        "min": 22.03,
+        "avg": 22.22,
+        "max": 22.55,
+        "count": 7
+      },
+      "humidity": {
+        "min": 38.15,
+        "avg": 39.93,
+        "max": 48.7,
+        "count": 7
+      },
+      "pressure": {
+        "min": 1035,
+        "avg": 1035.9,
+        "max": 1037,
+        "count": 7
+      },
+      "battery": 100
+    },
+    {
+      "date": "2026-12-18",
+      "room": "Kitchen",
+      "temperature": {
+        "min": 23.14,
+        "avg": 23.28,
+        "max": 23.44,
+        "count": 7
+      },
+      "humidity": {
+        "min": 34.24,
+        "avg": 35.2,
+        "max": 36.58,
+        "count": 7
+      },
+      "pressure": {
+        "min": 1024,
+        "avg": 1024.6,
+        "max": 1025,
+        "count": 7
+      },
+      "battery": 100
+    },
+    {
+      "date": "2026-12-18",
+      "room": "Office 1",
+      "temperature": {
+        "min": 22.44,
+        "avg": 22.87,
+        "max": 23.41,
+        "count": 7
+      },
+      "humidity": {
+        "min": 36.44,
+        "avg": 36.68,
+        "max": 36.81,
+        "count": 7
+      },
+      "pressure": {
+        "min": 1006,
+        "avg": 1006.7,
+        "max": 1007,
         "count": 7
       },
       "battery": 100
